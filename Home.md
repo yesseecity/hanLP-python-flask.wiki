@@ -1,42 +1,120 @@
-# Welcome
+# hanLP API
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+header 均帶入 Content-Type: application/json
 
-## Wiki features
+## 分詞/文法工具
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki.
+* ###繁中
+>http://<serverIP>/tcSegment
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+* ###簡中
+>http://<serverIP>/segment
 
-Go ahead and try:
+* ###名稱優先
+>http://<serverIP>/translatedName
 
+* ###日本名稱優先
+>http://<serverIP>/jpName
+
+* ###單一字詞詞性
+>http://<serverIP>/indexTokenizer
+
+* ###NLP 分詞
+>http://<serverIP>/nlpTokenizer
+
+* ###優先分出url
+>http://<serverIP>/urlTokenizer
+
+* ###優先分出量詞
+>http://<serverIP>/quantifier
+
+* ###優先分出組織
+>http://<serverIP>/org
+
+* ###優先分出地名
+>http://<serverIP>/place
+
+
+使用方式:
+
+送出
 ```
-$ git clone https://foxdata@bitbucket.org/foxdata/hanlp-python.git/wiki
+{
+  "content":"要分析的內文"
+}
 ```
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
+  回傳
 ```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
+{
+  "response": [
+    "要/v",
+    "分析/vn",
+    "的/ude1",
+    "內文/n"
+  ]
+}
 ```
 
+- - - -
+* ## 文章關鍵字
+>http://<serverIP>/keyword
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+使用方式:
+  帶入文章(content)及關鍵字數量(num)
 
+送出
+```
+{
+    "content":"小學的時候老師教過，寫作文要有重點。現代人在網路上講重點時會講三次，因為很重要，所以講三次",
+    "num": 4
+}
+```
 
-Have fun!
+  回傳
+```
+{
+  "response": ["重點", "現代", "網路", "寫作文"]
+}
+```
+- - - -
+
+* ##分析並回傳片語
+>http://<serverIP>/phrase
+
+    使用方式:
+      帶入文章(content)及片語數量(num)，格式同上
+- - - -
+
+* ## 文章總結
+>http://<serverIP>/summary
+
+    使用方式:
+      帶入文章(content)及結語數量(num)，格式同上
+- - - -
+
+* ## 文字轉換
+>http://<serverIP>/convert/2tc
+>
+>http://<serverIP>/convert/2sc
+>
+>http://<serverIP>/convert/tw2s
+>
+>http://<serverIP>/convert/s2tw
+>
+>http://<serverIP>/convert/hk2s
+>
+>http://<serverIP>/convert/s2hk
+>
+>http://<serverIP>/convert/hk2tw
+>
+>http://<serverIP>/convert/tw2hk
+>
+>http://<serverIP>/convert/t2tw
+>
+>http://<serverIP>/convert/t2hk
+>
+>http://<serverIP>/convert/tw2t
+>
+>http://<serverIP>/convert/hk2t
+
