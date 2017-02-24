@@ -1,38 +1,38 @@
 # hanLP API
 
-header 均帶入 Content-Type: application/json
+header 均帶入 Content-Type: application/json，並以POST的方式送出
 
 ## 分詞/文法工具
 
 * ###繁中
->http://<serverIP>/tcSegment
+>http://yourServerIP/tcSegment
 
 * ###簡中
->http://<serverIP>/segment
+>http://yourServerIP/segment
 
 * ###名稱優先
->http://<serverIP>/translatedName
+>http://yourServerIP/translatedName
 
 * ###日本名稱優先
->http://<serverIP>/jpName
+>http://yourServerIP/jpName
 
 * ###單一字詞詞性
->http://<serverIP>/indexTokenizer
+>http://yourServerIP/indexTokenizer
 
 * ###NLP 分詞
->http://<serverIP>/nlpTokenizer
+>http://yourServerIP/nlpTokenizer
 
 * ###優先分出url
->http://<serverIP>/urlTokenizer
+>http://yourServerIP/urlTokenizer
 
 * ###優先分出量詞
->http://<serverIP>/quantifier
+>http://yourServerIP/quantifier
 
 * ###優先分出組織
->http://<serverIP>/org
+>http://yourServerIP/org
 
 * ###優先分出地名
->http://<serverIP>/place
+>http://yourServerIP/place
 
 
 使用方式:
@@ -58,7 +58,7 @@ header 均帶入 Content-Type: application/json
 
 - - - -
 * ## 文章關鍵字
->http://<serverIP>/keyword
+>http://yourServerIP/keyword
 
 使用方式:
   帶入文章(content)及關鍵字數量(num)
@@ -80,41 +80,41 @@ header 均帶入 Content-Type: application/json
 - - - -
 
 * ##分析並回傳片語
->http://<serverIP>/phrase
+>http://yourServerIP/phrase
 
     使用方式:
       帶入文章(content)及片語數量(num)，格式同上
 - - - -
 
 * ## 文章總結
->http://<serverIP>/summary
+>http://yourServerIP/summary
 
     使用方式:
       帶入文章(content)及結語數量(num)，格式同上
 - - - -
 
 * ## 文字轉換
->http://<serverIP>/convert/2tc
+>http://yourServerIP/convert/2tc
 >
->http://<serverIP>/convert/2sc
+>http://yourServerIP/convert/2sc
 >
->http://<serverIP>/convert/tw2s
+>http://yourServerIP/convert/tw2s
 >
->http://<serverIP>/convert/s2tw
+>http://yourServerIP/convert/s2tw
 >
->http://<serverIP>/convert/hk2s
+>http://yourServerIP/convert/hk2s
 >
->http://<serverIP>/convert/s2hk
+>http://yourServerIP/convert/s2hk
 >
->http://<serverIP>/convert/hk2tw
+>http://yourServerIP/convert/hk2tw
 >
->http://<serverIP>/convert/tw2hk
+>http://yourServerIP/convert/tw2hk
 >
->http://<serverIP>/convert/t2tw
+>http://yourServerIP/convert/t2tw
 >
->http://<serverIP>/convert/t2hk
+>http://yourServerIP/convert/t2hk
 >
->http://<serverIP>/convert/tw2t
+>http://yourServerIP/convert/tw2t
 >
->http://<serverIP>/convert/hk2t
+>http://yourServerIP/convert/hk2t
 
