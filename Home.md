@@ -4,11 +4,16 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 
 ## 分詞/文法工具
 
+* ###簡中
+>http://yourServerIP/segment
+
 * ###繁中
 >http://yourServerIP/tcSegment
 
-* ###簡中
->http://yourServerIP/segment
+以下分詞工具預設為繁中
+
+* ###CRF分詞
+>http://yourServerIP/crfSegment
 
 * ###名稱優先
 >http://yourServerIP/translatedName
