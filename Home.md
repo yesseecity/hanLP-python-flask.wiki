@@ -98,6 +98,35 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
       帶入文章(content)及結語數量(num)，格式同上
 - - - -
 
+* ## 比對字詞的相似性
+>http://yourServerIP/wordDistance
+
+
+使用方式:
+
+送出
+```
+{
+    "compare":["蟑螂","蚊子"]
+}
+```
+
+  回傳
+```
+{
+  "response": {
+    "distance": 10383606,
+    "compare": [
+      "蟑螂",
+      "蚊子"
+    ],
+    "similarity": 0.9998602455488683
+  }
+}
+```
+- - - -
+
+- - - -
 * ## 文字轉換
 >http://yourServerIP/convert/2tc
 >
