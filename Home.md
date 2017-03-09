@@ -89,6 +89,7 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 
     使用方式:
       帶入文章(content)及片語數量(num)，格式同上
+
 - - - -
 
 * ## 文章總結
@@ -96,6 +97,7 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 
     使用方式:
       帶入文章(content)及結語數量(num)，格式同上
+
 - - - -
 
 * ## 比對字詞的相似性
@@ -124,9 +126,9 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
   }
 }
 ```
-- - - -
 
 - - - -
+
 * ## 文字轉換
 >http://yourServerIP/convert/2tc
 >
