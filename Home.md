@@ -45,7 +45,9 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 送出
 ```
 {
-  "content":"要分析的內文"
+  "content":"要分析的內文",
+  "enablePOSTagging": true, // (true/false or 1/0, default=true)
+  "enableCustomDic": true, // (true/false or 1/0, default=true, only for /segment)
 }
 ```
 
