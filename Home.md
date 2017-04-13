@@ -4,13 +4,13 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 
 ## 分詞/文法工具
 
-* ###簡中
->http://yourServerIP/segment
-
 * ###繁中
 >http://yourServerIP/tcSegment
 
-以下分詞工具預設為繁中
+以下分詞工具預設會先把繁中轉成簡中，再進行分詞，最後回傳繁中
+
+* ###標準分詞
+>http://yourServerIP/segment
 
 * ###CRF分詞
 >http://yourServerIP/crfSegment
@@ -82,6 +82,26 @@ header 均帶入 Content-Type: application/json，並以POST的方式送出
 ```
 {
   "response": ["重點", "現代", "網路", "寫作文"]
+}
+```
+- - - -
+* ## 新增關鍵字到自訂辭典
+>http://yourServerIP/addKeyword
+
+使用方式:
+  帶入關鍵字(keywords)
+
+送出
+```
+{
+    "keywords":["奈米香蕉", "30cm巨蕉"]
+}
+```
+
+  回傳
+```
+{
+  "response": "succes"
 }
 ```
 - - - -
